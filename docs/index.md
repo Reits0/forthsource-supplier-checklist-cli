@@ -33,4 +33,4 @@ python check_supplier.py sample_supplier.json
 
 - [ForthSource](https://forthsource.io) (direct factory verification & sourcing)
 - [Import Landed Cost Calculator](https://forthsource.io/tools/landed-cost-calculator)
-- [Verified Factories Directory](https://forthsource.io/factories)
+- [Verified Factories Directory](https://forthsource.io/)
