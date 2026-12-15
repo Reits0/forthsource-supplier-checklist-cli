@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forthsource-supplier-check"
+version = "1.0.0"
+description = "Validate factory due-diligence profiles for registration IDs, bank beneficiary match, certifications, and payment terms."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "ForthSource"}]
+keywords = ["ecommerce", "shopify", "ops", "cli"]
+
+[project.urls]
+Homepage = "https://forthsource.io/tools/landed-cost-calculator"
+Documentation = "https://forthsource-supplier-checklist-cli.readthedocs.io/en/latest/"
+Repository = "https://github.com/Reits0/forthsource-supplier-checklist-cli"
+
+[project.scripts]
+forthsource-supplier-check = "check_supplier:main"

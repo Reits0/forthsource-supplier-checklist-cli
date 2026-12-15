@@ -1,0 +1,17 @@
+name: 'ForthSource Factory Due-Diligence Checker'
+description: 'Validate factory due-diligence profiles for registration IDs, bank beneficiary match, certifications, and payment terms.'
+author: 'ForthSource'
+branding:
+  icon: 'shield'
+  color: 'purple'
+inputs:
+  supplier-json:
+    description: 'Path to JSON file containing supplier due-diligence fields'
+    required: false
+    default: 'sample_supplier.json'
+runs:
+  using: 'composite'
+  steps:
+    - name: Run ForthSource Factory Due-Diligence Checker
+      shell: bash
+      run: python3 "${{ github.action_path }}/check_supplier.py" "${{ inputs.supplier-json }}"
