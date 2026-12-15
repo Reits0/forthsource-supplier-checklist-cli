@@ -14,7 +14,7 @@ python check_supplier.py sample_supplier.json
 
 - [ForthSource](https://forthsource.io)
 - [Import Landed Cost Calculator](https://forthsource.io/tools/landed-cost-calculator)
-- [Verified Factory Profiles](https://forthsource.io/factories)
+- [Verified Factory Profiles](https://forthsource.io/)
 
 ## License
 
