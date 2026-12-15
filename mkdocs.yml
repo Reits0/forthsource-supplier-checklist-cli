@@ -1,0 +1,4 @@
+site_name: ForthSource Supplier Checklist CLI
+site_url: https://forthsource-supplier-checklist-cli.readthedocs.io/
+nav:
+  - Home: index.md

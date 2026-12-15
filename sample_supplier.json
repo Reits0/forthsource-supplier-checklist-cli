@@ -1,0 +1,10 @@
+{
+  "legal_name": "Shenzhen Example Manufacturing Co., Ltd.",
+  "country": "CN",
+  "business_license_id": "91440300MA5EXAMPLE",
+  "moq_units": 500,
+  "lead_time_days": 25,
+  "payment_terms": "30% deposit, 70% after pre-shipment inspection",
+  "bank_account_matches_legal_name": true,
+  "certifications": ["ISO 9001:2015", "BSCI"]
+}
